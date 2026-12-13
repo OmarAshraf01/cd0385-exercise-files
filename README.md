@@ -1,37 +1,24 @@
-# Purpose of This Repo
+# Machine learning concepts, course exercise files
 
-This repo is meant to be used to keep things organized during content development and act as the source of truth for all projects and exercises related to this course.
+The exercise files for Udacity's machine learning concepts course (cd0385), which I worked through in July 2024. Four modules of notebooks with the data they use.
 
-## Folder Structure
+## What is in here
 
-### Lesson Folder
+- `algorithms-and-tools/` - linear models, XGBoost, AutoGluon
+- `exploratory-data-analysis/` - SageMaker Studio, Data Wrangler, Ground Truth, and an iris dataset walkthrough
+- `machine-learning-concepts/` - supervised against unsupervised learning, regression against classification, and an ML lifecycle case study
+- `model-deployment-workflow/` - dataset principles, data cleaning and feature engineering, model training and evaluation, then a diabetes model
+- `%localappdata%/` - a stray folder from a Windows path, committed by accident
 
-This repo contains a folder for each `lesson` and one `project` folder.
+## Running it
 
-Example
 ```
-lesson-1-hello
-lesson-2-world
-lesson-3-foo
-lesson-4-bar
-project
-```
-
-Each `lesson` folder is named using the naming convention of `lesson-#-name-of-lesson`.
-
-Example
-```
-lesson-1-hello
+pip install jupyter pandas numpy scikit-learn matplotlib seaborn
+jupyter notebook
 ```
 
-Four lesson folders have been provided as a template; However, you may need to add more or possibly use less than four depending on what is needed.
+Each concept folder keeps its own notebooks and data.
 
-If you require an additional lesson folder, you can make a copy of the folder and paste it into the root directory.
+## Note
 
-### Exercises Folder
-
-Each `lesson` folder contains an `exercises` folder. This `exercises` folder should contain all files and instructions necessary for the exercises along with the solution. The solutions for these exercises will be shared with students. See the `README` in the `exercises` folder for information about folder structure.
-
-### Project Folder
-
-The `project` folder should contain all files and instructions necessary for setup. If possible, a set of instructions should be provided for both Udacity workspaces and a way to work locally (for both MacOS and Windows OS). At a minimum, one set of instructions should be provided. A `README` template has been provided in the project folder. This template layout should be used to write your README.
+The course content, the notebooks and the license are Udacity's, under CC BY-NC-ND. See `LICENSE.md`. No license is asserted over the material here; what is mine is the work done inside the exercises.
